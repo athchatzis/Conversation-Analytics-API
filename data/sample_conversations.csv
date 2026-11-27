@@ -1,0 +1,9 @@
+tweet_id,author_id,inbound,created_at,text,in_response_to_tweet_id
+demo-001,demo-customer-a,True,Sun Nov 01 09:00:00 +0000 2026,"My tracking link shows an error, can you check it?",
+demo-002,demo-agent-a,False,Sun Nov 01 09:02:00 +0000 2026,I will check the tracking link for you.,demo-001
+demo-003,demo-agent-b,False,Sun Nov 01 09:12:00 +0000 2026,The replacement tracking link is now active.,demo-001
+demo-004,demo-customer-b,True,Mon Nov 02 10:00:00 +0000 2026,Can I change the delivery address before dispatch?,
+demo-005,demo-agent-a,False,Mon Nov 02 10:05:00 +0000 2026,Yes. You can update the delivery address in your order.,demo-004
+demo-006,demo-customer-c,True,Wed Nov 04 11:00:00 +0000 2026,Where can I find a copy of my invoice?,
+demo-007,demo-agent-b,False,Wed Nov 04 11:08:00 +0000 2026,You can download the invoice from your order history.,demo-006
+demo-008,demo-customer-d,True,Wed Nov 04 12:00:00 +0000 2026,Is Saturday delivery available?,

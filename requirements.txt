@@ -1,0 +1,12 @@
+# API, validation, and CSV file uploads
+fastapi[standard]
+pydantic>=2,<3
+python-multipart
+
+# Analytics and dashboard
+pandas>=2
+requests
+streamlit
+
+# Test suite
+pytest
